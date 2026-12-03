@@ -1,0 +1,1 @@
+Prototipul interactiv al aplicatiei Gestionarea unei biblioteci.
